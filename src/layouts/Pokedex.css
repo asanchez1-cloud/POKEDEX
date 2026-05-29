@@ -1,0 +1,151 @@
+.fondo {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh; 
+    width: 100%; 
+    background-color: white;
+    position: relative;
+    overflow: hidden; 
+}
+
+.fondo.fondo-abierto {
+    background-color: #a7e3f4;
+}
+
+/* --- ANIMACIÓN DE DESPLAZAMIENTO --- */
+.fondo-abierto .tapa-arriba {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    border-radius: 0%;
+}
+
+
+.fondo-abierto .tapa-abajo {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    border-radius: 0%;
+}
+
+.fondo-abierto .contenedor-centro {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* TAPAS  -----------------------------------------*/
+.tapa-arriba, .tapa-abajo {
+    width: 320px; 
+    height:150px; 
+    background-color: #cf3b3b;
+    position: relative;
+    transform-origin: center;
+    transition: transform 0.8s;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.tapa-arriba {
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    
+}
+
+.tapa-abajo {
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    
+}
+
+/* CÍRCULOS -----------------------------------------*/
+.contenedor-circulo-arriba{
+    width: 100%; 
+    height: 110px; 
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+.contenedor-circulo-abajo{
+    width: 100%; 
+    height: 110px; 
+    transform: rotate(180deg);
+    display: flex;
+    justify-content: center;
+}
+
+.medio-circulo-arriba {
+    width: 200px;
+    height: 200px;
+    border: 25px solid #1a1a1a;
+    border-radius: 50%;
+    background-color: #a7e3f4;
+    background-clip: padding-box;
+    box-shadow: 0 0 0 4px #b0b0b0;
+}
+
+.medio-circulo-abajo {
+    width: 200px;
+    height: 200px;
+    border: 25px solid #1a1a1a;
+    border-radius: 50%;
+    background-color: #a7e3f4;
+    background-clip: padding-box;
+    box-shadow: 0 0 0 4px #b0b0b0;
+}
+
+/* BOTÓN ---------------------------------------------------*/
+.contenedor-centro {
+    width: 320px;
+    height: 60px; 
+    background-color: #a7e3f4; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.boton-abrir {
+    width: 60px;
+    height: 60px;
+    background-color: #7bcfdf; 
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+/* ESQUINAS  ------------------------------------*/
+.esquina-arriba-izquierda1, .esquina-arriba-derecha1, 
+.esquina-abajo-izquierda1, .esquina-abajo-derecha1 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border: 4px solid #1a1a1a; 
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.esquina-arriba-izquierda1 { top: -30px; left: -30px; }
+.esquina-arriba-derecha1 { top: -30px; right: -30px; }
+.esquina-abajo-izquierda1 { bottom: -30px; left: -30px; }
+.esquina-abajo-derecha1 { bottom: -30px; right: -30px; }
+
+.esquina-arriba-izquierda2, .esquina-arriba-derecha2, 
+.esquina-abajo-izquierda2, .esquina-abajo-derecha2 {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 4px solid #1a1a1a;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.esquina-arriba-izquierda2 { top: -40px; left: -40px; }
+.esquina-arriba-derecha2 { top: -40px; right: -40px; }
+.esquina-abajo-izquierda2 { bottom: -40px; left: -40px; }
+.esquina-abajo-derecha2 { bottom: -40px; right: -40px; }

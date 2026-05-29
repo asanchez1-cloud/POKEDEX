@@ -1,0 +1,221 @@
+/* CONTENEDOR PRINCIPAL */
+.contenedor-home {
+    width: 100%;
+    height: 80%; 
+    justify-content: center;
+    overflow: hidden; 
+}
+
+.contenedor-home .padre {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    height: 100%;
+    justify-content: space-between;
+
+}
+
+/* SECCIÓN SUPERIOR */
+.seccion-superior {
+    width: 97%;
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    z-index: 10;
+    margin-top: 100px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.buscador-api {
+    display: flex;
+    background-color: white; 
+    border: 3px solid black;
+    border-radius: 25px;
+    padding: 6px 12px;
+    flex: 1; 
+    max-height: 40px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ .input-pokedex {
+    border: none;
+    outline: none;
+    width: 85%;
+    background: transparent;
+    font-size: 14px;
+    color: black;
+}
+
+.buscador-api .icono-buscador {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.seccion-superior .filtros-contenedor {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    white-space: nowrap; 
+}
+
+.filtros-contenedor .icono-filtro {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.filtros-contenedor .p-texto {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 13px;
+    margin: 0;
+    color: black;
+}
+
+.padre .lista-pokemons-scroll h1,
+.padre .lista-pokemons-scroll h2,
+.padre .lista-pokemons-scroll h3,
+.padre .lista-pokemons-scroll .titulo-listado { 
+    display: none;
+}
+
+.padre .lista-pokemons-scroll {
+    flex: 1; 
+    width: 100%;
+    overflow-y: auto; 
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+.tarjeta-pokemon img {
+    width: 85px;          
+    height: 85px;         
+    
+    object-fit: contain;  
+    display: block;
+    margin: 0 auto;       
+    
+    image-rendering: pixelated; 
+    image-rendering: crisp-edges; 
+}
+
+/* BOTONES INFERIORES */
+.footer-botones {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ .recuadro-foto-circular {
+    width: 65px;
+    height: 65px;
+    border: 3px solid black; 
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+}
+
+.p-cerrar {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 18px;
+    color: black;
+    border: 3px solid black;
+    background-color: #a7e3f4;
+    
+    padding: 5px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 110px;
+
+}
+
+.recuadro-foto-circular .img-pokedex {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.recuadro-foto-circular{
+    margin-bottom: 110px;
+}
+
+.filtros-wrapper {
+    position: relative;
+}
+
+.menu-desplegable {
+    position: absolute;
+    top: 35px;
+    right: 0;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 12px;
+    width: 160px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 200;
+    padding: 5px 0;
+}
+
+.opcion-menu {
+    padding: 10px 15px;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 11px;
+    color: black;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.opcion-menu:hover {
+    background-color: #a7e3f4;
+}
+
+.opcion-menu.activa {
+    background-color: #a7e3f4;
+}
+
+/* El segundo bloque que se abre hacia la izquierda con la lista de checks */
+.submenu-desplegable {
+    position: absolute;
+    top: 0;
+    right: 165px;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 12px;
+    width: 140px;
+    overflow-y: auto;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.item-filtro {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    font-size: 12px;
+    color: black;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+/* Efecto hover para cada casilla de selección */
+.item-filtro:hover {
+    background-color: #f0f0f0;
+    border-radius: 6px;
+}
+
+/* El cuadradito del checkbox físico propiamente dicho */
+.item-filtro input {
+    cursor: pointer;
+    width: 14px;
+    height: 14px;
+}

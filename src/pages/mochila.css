@@ -1,0 +1,181 @@
+.padre-mochila {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.contenedor-mochila {
+    display: flex;
+    width: 100%;
+    height: 260px; 
+    border: 3px solid #000;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #2ab2a2; 
+}
+
+/* COLUMNA IZQUIERDA */
+.columna-izquierda {
+    width: 40%;
+    background-color: #f1b75c; 
+    border-right: 3px solid #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.categoria-titulo {
+    background-color: #f9df99;
+    border: 2px solid #b78431;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 13px;
+    color: #4a4a4a;
+    padding: 3px;
+    text-transform: uppercase;
+}
+
+.seccion-mochila-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.circulo-mochila {
+    width: 80px;
+    height: 80px;
+    background-color: #2ab2a2; 
+    border: 3px solid #000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen-mochila-asset {
+    width: 100%;
+    object-fit: contain;
+}
+
+.boton-ordenar-contenedor {
+    display: flex;
+    justify-content: center;
+}
+
+.boton-ordenar {
+    background-color: #1e7066;
+    color: #fff;
+    border: 2px solid #000;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 4px 12px;
+    cursor: pointer;
+}
+
+/* COLUMNA DERECHA */
+.columna-derecha {
+    width: 60%;
+    background-color: #fcebc4; 
+    box-sizing: border-box;
+}
+
+.lista-objetos-scroll {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-objetos-scroll::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+
+.lista-objetos-scroll {
+    scrollbar-width: none;
+}
+
+/* FILAS DE OBJETOS */
+.item-objeto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    border-bottom: 2px solid #e0ce9f;
+    font-size: 13px;
+    font-weight: bold;
+    color: #4a4a4a;
+    cursor: pointer;
+}
+
+.item-objeto:hover {
+    background-color: #f5dba2;
+}
+
+.item-objeto.seleccionado {
+    background-color: #f8f1df;
+    color: #ff0000; 
+    border-left: 4px solid #ff0000;
+}
+
+/* Estilo para los sprites pixelados que vienen de la PokeAPI */
+.item-nombre {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-transform: capitalize;
+}
+
+.mini-sprite-objeto {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    image-rendering: pixelated; /* Mantiene el pixel art nítido */
+}
+
+.item-cantidad {
+    font-family: monospace;
+    font-size: 13px;
+}
+
+/* DESCRIPCIÓN */
+.descripcion-objeto-caja {
+    width: 100%;
+    height: 60px;
+    background-color: #0b456f; 
+    border: 3px solid #fff;
+    outline: 2px solid #000;
+    border-radius: 8px;
+    padding: 6px 12px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.descripcion-objeto-caja p {
+    margin: 0;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.cargando-mochila {
+    text-align: center;
+    font-family: 'Arial Black', sans-serif;
+    color: white;
+    padding-top: 100px;
+}
